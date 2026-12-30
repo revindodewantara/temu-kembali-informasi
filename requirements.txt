@@ -1,0 +1,6 @@
+streamlit>=1.32
+sentence-transformers>=2.7
+torch
+numpy
+pandas
+scikit-learn
